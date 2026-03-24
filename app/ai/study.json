@@ -1,0 +1,86 @@
+{
+  "agency": "RESEARCH",
+  "services": {
+    "digital": ["strategy", "art direction", "web development"],
+    "branding": [
+      "brand identity",
+      "logo design",
+      "content creation",
+      "photo direction"
+    ]
+  },
+  "case_studies": [
+    {
+      "name": "AURA Labs",
+      "description": "Reframing a research-first brand for cultural relevance",
+      "problem": "Brand felt clinical, fragmented, and disconnected from evolving audience expectations",
+      "solution_summary": "Developed a modular brand identity, introduced a dynamic visual system, and rebuilt the web platform as a flexible editorial and product experience",
+      "tags": [
+        "b2b",
+        "research",
+        "product platform",
+        "branding",
+        "editorial",
+        "web"
+      ],
+      "ideal_for": [
+        "brand repositioning",
+        "product companies entering new markets",
+        "organizations needing stronger storytelling"
+      ],
+      "full_case_study": "AURA Labs approached RESEARCH at an inflection point. Known internally for rigorous product innovation, their external presence felt clinical, fragmented, and disconnected from the audiences they were beginning to attract. We began with a deep audit across digital touchpoints, internal documentation, and user perception. What emerged was a clear tension: a company rooted in science but increasingly shaping culture. Our strategy centered on translating credibility into clarity without losing edge. We developed a new brand identity system built on modular typography, restrained color, and a dynamic visual language that could scale across product, marketing, and partnerships. Photography direction leaned into tactility and human context, grounding abstract innovation in lived experience. Digitally, we rebuilt their web platform to function as both a product gateway and editorial space. Structured storytelling, flexible CMS modules, and performance-driven development allowed AURA to publish with speed while maintaining visual integrity. The result was a cohesive brand ecosystem that elevated perception, improved engagement, and positioned AURA Labs as both a technical leader and cultural participant.",
+      "services_applied": {
+        "digital": ["strategy", "art direction", "web development"],
+        "branding": ["brand identity", "content creation", "photo direction"]
+      }
+    },
+    {
+      "name": "NOVA District",
+      "description": "Designing a spatial identity for a new urban destination",
+      "problem": "Lack of a unified identity across physical space, digital platforms, and user experience",
+      "solution_summary": "Created a responsive spatial identity system, integrated wayfinding and environmental design, and developed a mobile-first digital platform",
+      "tags": [
+        "real estate",
+        "spatial design",
+        "wayfinding",
+        "experiential",
+        "branding",
+        "mobile"
+      ],
+      "ideal_for": [
+        "physical spaces needing cohesive identity",
+        "multi-channel brand systems",
+        "experience-driven environments"
+      ],
+      "full_case_study": "NOVA District, a mixed-use development, needed more than branding. They needed a unifying idea that could exist across architecture, wayfinding, digital platforms, and on-site experiences. RESEARCH approached the project as a spatial system rather than a static identity. We defined a core concept rooted in movement and convergence, reflecting the district’s role as a hub for work, culture, and nightlife. Visually, we developed a responsive identity that adapted across scales, from large-format environmental graphics to small digital interactions. Signage and wayfinding were designed as extensions of the brand, guiding visitors intuitively while reinforcing a cohesive visual language. On the experiential side, we collaborated on sound design strategies for shared spaces, introducing subtle sonic cues that enhanced navigation and atmosphere without overwhelming the environment. The digital layer connected everything. A mobile-first platform allowed visitors to explore events, navigate the district, and engage with the space before arriving. NOVA District launched as a fully integrated experience, where branding, environment, and interaction felt inseparable.",
+      "services_applied": {
+        "digital": ["strategy", "art direction"],
+        "branding": ["brand identity", "content creation"]
+      }
+    },
+    {
+      "name": "KINETIC",
+      "description": "Building a multi-sensory identity for a debut music project",
+      "problem": "Needed a cohesive identity and launch strategy to stand out in a saturated music landscape",
+      "solution_summary": "Developed a multi-sensory brand system, including visual identity, motion, web experience, and immersive launch events",
+      "tags": [
+        "music",
+        "entertainment",
+        "branding",
+        "immersive",
+        "web",
+        "content"
+      ],
+      "ideal_for": [
+        "creative launches",
+        "artist branding",
+        "projects requiring immersive storytelling"
+      ],
+      "full_case_study": "KINETIC, an emerging artist, came to RESEARCH ahead of their debut release with a clear ambition: to create a world, not just a drop. We started by defining the emotional and sonic core of the project. The music explored tension between control and chaos, which became the foundation for the visual and experiential system. The brand identity embraced contrast. Sharp, minimal typography was paired with distorted motion graphics and fragmented imagery. Album artwork, social content, and live visuals were designed as a continuous narrative rather than isolated assets. We directed photography that captured raw, in-between moments rather than polished performance shots, reinforcing authenticity and unpredictability. Digitally, we built a lightweight, immersive web experience that evolved over time. Fans could access exclusive content, interact with visual elements tied to specific tracks, and experience the project beyond streaming platforms. The rollout extended into physical space through intimate listening events, where sound design, lighting, and projection created a fully immersive environment aligned with the project’s identity. KINETIC’s debut didn’t just introduce an artist. It established a distinct, recognizable world that audiences could step into.",
+      "services_applied": {
+        "digital": ["strategy", "art direction", "web development"],
+        "branding": ["brand identity", "content creation", "photo direction"]
+      }
+    }
+  ]
+}
